@@ -24,7 +24,7 @@
 </head>
 <body>
   <h1>Datenschutzerklärung – Wetter AW</h1>
-  <p class="stand">Stand: 11. Oktober 2026</p>
+  <p class="stand">Stand: 23. November 2026</p>
 
   <p>
     Wetter AW ist eine Wetter-App mit Vorhersage, Regenradar und
@@ -157,9 +157,12 @@
       Monat, kein Ort.
     </li>
     <li>
-      <strong>EUMETNET OPERA</strong> über den Speicherdienst CloudFerro
-      (<code>s3.waw3-1.cloudferro.com</code>): Radarbilder. Übermittelt wird
-      nur, welcher Kartenausschnitt geladen wird.
+      <strong>EUMETNET OPERA</strong> über die Speicherdienste des
+      Europäischen Zentrums für mittelfristige Wettervorhersage (ECMWF,
+      <code>object-store.os-api.cci1.ecmwf.int</code>) und CloudFerro
+      (<code>s3.waw3-1.cloudferro.com</code>): Radarbilder für die Karte und
+      für „jetzt“ am Wetterort. Übermittelt wird nur, welche Radarkacheln
+      geladen werden (je rund 250 × 250 km), kein genauer Ort.
     </li>
     <li>
       <strong>Deutscher Wetterdienst</strong> (<code>maps.dwd.de</code>):
